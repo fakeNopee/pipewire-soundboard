@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.wav
+*.mp3
+*.flac
+*.opus
+*.ogg
+*.pcm
+*.log
+*.lock
+banks.json
+devices.json
+volumes.json
+recordings/
+*.zip
